@@ -1,0 +1,22 @@
+export const QUESTIONS = [
+  "What is your favourite food?",
+  "Do you have any pets? If yes, what are their names?",
+  "What is your favourite game to play at school?",
+  "What makes you laugh the most?",
+  "What is your favourite book or story?",
+  "If you could have any superpower, what would it be?",
+  "What is your favourite thing to do on the weekend?",
+  "What is something you are really good at?",
+  "What is your favourite colour?",
+  "What is your favourite movie or TV show?",
+  "If you could visit any place in the world, where would you go?",
+  "What is your favourite animal?",
+  "What is a hobby you enjoy?",
+  "What is something that makes you feel proud?",
+  "What is your favourite subject at school?",
+  "If you could have any job when you grow up, what would it be?",
+  "What is your favourite song or type of music?",
+  "Do you have a favourite sport or activity?",
+  "What is a fun fact about you?",
+  "If you could invent something, what would it be?"
+];
